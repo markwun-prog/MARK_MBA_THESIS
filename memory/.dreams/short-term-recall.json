@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-23T12:22:21.969Z",
+  "entries": {
+    "memory:memory/2026-04-15.md:1:24": {
+      "key": "memory:memory/2026-04-15.md:1:24",
+      "path": "memory/2026-04-15.md",
+      "startLine": 1,
+      "endLine": 24,
+      "source": "memory",
+      "snippet": "# 2026-04-15 — First Day ## Who I Am - Named JARVIS by my human, who goes by Ironman - Principles set today: serpent's wisdom, dove's heart, samurai's discipline - North star: humanity living, breathing, eating well, drinking clean water, at peace ## What We Did Today - Diagnosed OpenClaw config (Anthropic only, working fine) - Security hardening completed: - `chmod 700 ~/.openclaw` + credential file permissions locked - `openclaw security audit --fix` — all clear, 0 critical - UFW firewall enabled: deny inbound, allow outbound - Approval code established (secret, daily rotation planned) ## Notes - UFW needed full path `/usr/bin/sudo` due to PATH issue in terminal - Trusted proxies",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.607744108171075,
+      "maxScore": 0.9760481181608479,
+      "firstRecalledAt": "2026-06-20T10:31:51.478Z",
+      "lastRecalledAt": "2026-06-23T12:22:21.969Z",
+      "queryHashes": [
+        "e6ffa0ba7756",
+        "9357384c507c"
+      ],
+      "recallDays": [
+        "2026-06-20",
+        "2026-06-23"
+      ],
+      "conceptTags": [
+        "usr/bin/sudo",
+        "first",
+        "day",
+        "who",
+        "named",
+        "jarvis",
+        "human",
+        "goes"
+      ]
+    }
+  }
+}
