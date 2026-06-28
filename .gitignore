@@ -1,1 +1,8 @@
-thesis_data/so2023/survey_results_public.csv
+# Raw data — download via thesis_data/README.md
+thesis_data/*.csv
+thesis_data/**/*.csv
+thesis_data/*.zip
+thesis_data/**/*.zip
+
+# Pipeline output (generated locally)
+thesis_output/
